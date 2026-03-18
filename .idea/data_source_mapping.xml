@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/script/complex queries.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/ddl.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/_1/_0basic-dml.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/_1/_1inserts_all.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/_1/_2team.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/_1/_3stadium.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/_1/_4user_player.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/_1/_5squad.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/_1/_6position.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/all_events/all_associated_subtype.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/all_events/all_end_location_event.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/all_events/all_event.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/all_events/all_event_player.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/competition.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/dml1.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event/event_18242.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event/event_22912.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event/event_3750191.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event/event_3773386.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event/event_3773457.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event_player/event_player_18242.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event_player/event_player_22912.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event_player/event_player_3750191.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event_player/event_player_3773386.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event_player/event_player_3773457.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event_sub_tables_v1/associated_subtype.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/event_sub_tables_v1/end_location_event.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/incersiones/match.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/sin-tabla/managers.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+    <file url="file://$PROJECT_DIR$/script/sin-tabla/referee.sql" value="22209a92-6c01-47ab-8f38-f2b87f8de8df" />
+  </component>
+</project>

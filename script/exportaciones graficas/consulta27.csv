@@ -1,0 +1,58 @@
+match_id,index_event,minute,tipo,player_name,equipo,location_x,location_y,end_x,end_y
+18242,48,0,Pass,Javier Alejandro Mascherano,Barcelona,6,27,29,20
+18242,50,0,Pass,Claudio Marchisio,Juventus,92,61,100,39
+18242,67,1,Pass,Andrea Pirlo,Juventus,120,80,108,44
+18242,143,3,Pass,Neymar da Silva Santos Junior,Barcelona,107,22,110,30
+18242,146,3,Pass,Andres Iniesta Lujan,Barcelona,112,31,110,38
+18242,294,7,Pass,Alvaro Borja Morata Martin,Juventus,110,58,101,52
+18242,528,12,Pass,Lionel Andres Messi Cuccittini,Barcelona,99,70,113,59
+18242,531,12,Pass,Luis Alberto Suarez Diaz,Barcelona,113,59,106,50
+18242,586,15,Pass,Ivan Rakitic,Barcelona,120,1,108,32
+18242,993,23,Pass,Alvaro Borja Morata Martin,Juventus,98,56,99,46
+18242,1105,26,Pass,Neymar da Silva Santos Junior,Barcelona,109,19,107,41
+18242,1106,26,Pass,Patrice Evra,Juventus,14,40,14,58
+18242,1653,38,Pass,Daniel Alves da Silva,Barcelona,74,61,89,64
+18242,1678,39,Pass,Neymar da Silva Santos Junior,Barcelona,97,27,102,34
+18242,1859,43,Pass,Claudio Marchisio,Juventus,68,33,88,6
+18242,1977,47,Pass,Ivan Rakitic,Barcelona,99,28,108,27
+18242,1992,48,Pass,Luis Alberto Suarez Diaz,Barcelona,104,58,108,49
+18242,2063,50,Pass,Luis Alberto Suarez Diaz,Barcelona,103,40,100,31
+18242,2251,54,Pass,Andrea Barzagli,Juventus,108,59,109,44
+18242,2330,57,Pass,Andrea Pirlo,Juventus,87,77,110,44
+18242,2550,62,Pass,Alvaro Borja Morata Martin,Juventus,107,60,98,54
+18242,2553,62,Pass,Claudio Marchisio,Juventus,98,52,102,38
+18242,2602,64,Pass,Patrice Evra,Juventus,97,22,96,34
+18242,2937,77,Pass,Alvaro Borja Morata Martin,Juventus,109,28,108,35
+18242,2939,78,Pass,Andrea Pirlo,Juventus,120,1,114,47
+18242,3004,80,Pass,Xavier Hernandez Creus,Barcelona,109,74,111,46
+18242,3018,81,Pass,Sergio Busquets i Burgos,Barcelona,114,71,93,34
+18242,3020,81,Pass,Ivan Rakitic,Barcelona,93,34,112,47
+18242,3108,83,Pass,Daniel Alves da Silva,Barcelona,110,67,107,33
+18242,3223,88,Pass,Carlos Alberto Tevez,Juventus,81,39,80,57
+18242,3229,89,Pass,Andrea Pirlo,Juventus,120,80,110,44
+18242,3324,91,Pass,Fernando Llorente Torres,Juventus,84,49,87,27
+18242,3424,96,Pass,Pedro Eliezer Rodriguez Ledesma,Barcelona,97,46,106,27
+22912,31,0,Pass,Sadio Mane,Liverpool,106,23,104,26
+22912,584,16,Pass,Jordan Brian Henderson,Liverpool,77,36,79,53
+22912,754,20,Pass,Roberto Firmino Barbosa de Oliveira,Liverpool,93,52,92,56
+22912,764,21,Pass,Trent Alexander-Arnold,Liverpool,91,80,115,67
+22912,1344,37,Pass,Joel Andre Job Matip,Liverpool,22,49,46,6
+22912,1349,38,Pass,Trent Alexander-Arnold,Liverpool,120,80,115,45
+22912,1557,45,Pass,Bamidele Alli,Tottenham Hotspur,93,32,90,43
+22912,1881,52,Pass,Andrew Robertson,Liverpool,87,17,83,33
+22912,1913,53,Pass,Georginio Wijnaldum,Liverpool,54,34,102,55
+22912,1956,53,Pass,Christian Dannemann Eriksen,Tottenham Hotspur,72,75,105,45
+22912,2029,56,Pass,Kieran Trippier,Tottenham Hotspur,120,80,113,37
+22912,2036,57,Pass,Danny Rose,Tottenham Hotspur,120,0,107,52
+22912,2430,68,Pass,Sadio Mane,Liverpool,95,54,106,45
+22912,2432,68,Pass,Mohamed Salah,Liverpool,106,45,102,45
+22912,2580,72,Pass,Heung-Min Son,Tottenham Hotspur,100,33,107,24
+22912,2791,78,Pass,Kieran Trippier,Tottenham Hotspur,115,70,111,35
+22912,2840,79,Pass,Bamidele Alli,Tottenham Hotspur,82,26,83,46
+22912,2847,79,Pass,Danny Rose,Tottenham Hotspur,104,20,105,37
+22912,2908,81,Pass,Jan Vertonghen,Tottenham Hotspur,32,31,47,27
+22912,2945,84,Pass,Kieran Trippier,Tottenham Hotspur,120,80,110,36
+22912,2968,86,Pass,James Philip Milner,Liverpool,120,80,110,50
+22912,2977,86,Pass,Joel Andre Job Matip,Liverpool,104,36,107,30
+22912,3088,92,Pass,Harry Kane,Tottenham Hotspur,74,38,89,24
+22912,3099,92,Pass,Danny Rose,Tottenham Hotspur,79,20,96,25

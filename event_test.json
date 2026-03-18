@@ -1,0 +1,1802 @@
+[
+  {
+    "id" : "9ec3d009-c15b-4a8d-be80-57a07f40755a",
+    "index" : 1,
+    "period" : 1,
+    "timestamp" : "00:00:00.000",
+    "minute" : 0,
+    "second" : 0,
+    "type" : {
+      "id" : 35,
+      "name" : "Starting XI"
+    },
+    "possession" : 1,
+    "possession_team" : {
+      "id" : 38,
+      "name" : "Tottenham Hotspur"
+    },
+    "play_pattern" : {
+      "id" : 1,
+      "name" : "Regular Play"
+    },
+    "team" : {
+      "id" : 38,
+      "name" : "Tottenham Hotspur"
+    },
+
+    "duration" : 0.0,
+    "tactics" : {
+      "formation" : 4231,
+      "lineup" : [ {
+        "player" : {
+          "id" : 3099,
+          "name" : "Hugo Lloris"
+        },
+        "position" : {
+          "id" : 1,
+          "name" : "Goalkeeper"
+        },
+        "jersey_number" : 1
+      }, {
+        "player" : {
+          "id" : 3308,
+          "name" : "Kieran Trippier"
+        },
+        "position" : {
+          "id" : 2,
+          "name" : "Right Back"
+        },
+        "jersey_number" : 2
+      }, {
+        "player" : {
+          "id" : 20005,
+          "name" : "Toby Alderweireld"
+        },
+        "position" : {
+          "id" : 3,
+          "name" : "Right Center Back"
+        },
+        "jersey_number" : 4
+      }, {
+        "player" : {
+          "id" : 3077,
+          "name" : "Jan Vertonghen"
+        },
+        "position" : {
+          "id" : 5,
+          "name" : "Left Center Back"
+        },
+        "jersey_number" : 5
+      }, {
+        "player" : {
+          "id" : 3594,
+          "name" : "Danny Rose"
+        },
+        "position" : {
+          "id" : 6,
+          "name" : "Left Back"
+        },
+        "jersey_number" : 3
+      }, {
+        "player" : {
+          "id" : 3091,
+          "name" : "Moussa Sissoko"
+        },
+        "position" : {
+          "id" : 9,
+          "name" : "Right Defensive Midfield"
+        },
+        "jersey_number" : 17
+      }, {
+        "player" : {
+          "id" : 3082,
+          "name" : "Harry Winks"
+        },
+        "position" : {
+          "id" : 15,
+          "name" : "Left Center Midfield"
+        },
+        "jersey_number" : 8
+      }, {
+        "player" : {
+          "id" : 3043,
+          "name" : "Christian Dannemann Eriksen"
+        },
+        "position" : {
+          "id" : 17,
+          "name" : "Right Wing"
+        },
+        "jersey_number" : 23
+      }, {
+        "player" : {
+          "id" : 3094,
+          "name" : "Bamidele Alli"
+        },
+        "position" : {
+          "id" : 19,
+          "name" : "Center Attacking Midfield"
+        },
+        "jersey_number" : 20
+      }, {
+        "player" : {
+          "id" : 3083,
+          "name" : "Heung-Min Son"
+        },
+        "position" : {
+          "id" : 21,
+          "name" : "Left Wing"
+        },
+        "jersey_number" : 7
+      }, {
+        "player" : {
+          "id" : 10955,
+          "name" : "Harry Kane"
+        },
+        "position" : {
+          "id" : 23,
+          "name" : "Center Forward"
+        },
+        "jersey_number" : 10
+      } ]
+    }
+  },
+  {
+    "id" : "0c45c33c-2e7b-482a-9bda-4d38f0348d3a",
+    "index" : 11,
+    "period" : 1,
+    "timestamp" : "00:00:07.704",
+    "minute" : 0,
+    "second" : 7,
+    "type" : {
+      "id" : 42,
+      "name" : "Ball Receipt*"
+    },
+    "possession" : 2,
+    "possession_team" : {
+      "id" : 24,
+      "name" : "Liverpool"
+    },
+    "play_pattern" : {
+      "id" : 9,
+      "name" : "From Kick Off"
+    },
+    "team" : {
+      "id" : 38,
+      "name" : "Tottenham Hotspur"
+    },
+
+
+    "player" : {
+      "id" : 10955,
+      "name" : "Harry Kane"
+    },
+    "position" : {
+      "id" : 23,
+      "name" : "Center Forward"
+    },
+    "location" : [ 51.2, 69.1 ],
+    "related_events" : [ "3cb70cbe-9267-43eb-8937-b1f8d00cc902" ],
+    "ball_receipt" : {
+      "outcome" : {
+        "id" : 9,
+        "name" : "Incomplete"
+      }
+    }
+  },
+  {
+    "id" : "9babcee7-0db0-4cf5-bbd3-b6ca2c0ff6e2",
+    "index" : 12,
+    "period" : 1,
+    "timestamp" : "00:00:07.704",
+    "minute" : 0,
+    "second" : 7,
+    "type" : {
+      "id" : 30,
+      "name" : "Pass"
+    },
+    "possession" : 2,
+    "possession_team" : {
+      "id" : 24,
+      "name" : "Liverpool"
+    },
+    "play_pattern" : {
+      "id" : 9,
+      "name" : "From Kick Off"
+    },
+    "team" : {
+      "id" : 24,
+      "name" : "Liverpool"
+    },
+
+    "player" : {
+      "id" : 3247,
+      "name" : "Fábio Henrique Tavares"
+    },
+    "position" : {
+      "id" : 10,
+      "name" : "Center Defensive Midfield"
+    },
+    "location" : [ 65.6, 14.2 ],
+    "duration" : 1.150397,
+    "related_events" : [ "3cb70cbe-9267-43eb-8937-b1f8d00cc902", "c1eae3aa-6fd0-459d-9172-1b4ab353a022", "ed845f12-5ed4-40e7-b296-a2e55d7482d7" ],
+    "pass" : {
+      "recipient" : {
+        "id" : 3535,
+        "name" : "Roberto Firmino Barbosa de Oliveira"
+      },
+      "length" : 17.442764,
+      "angle" : 0.16703369,
+      "height" : {
+        "id" : 3,
+        "name" : "High Pass"
+      },
+      "end_location" : [ 82.8, 17.1 ],
+      "type" : {
+        "id" : 66,
+        "name" : "Recovery"
+      },
+      "outcome" : {
+        "id" : 9,
+        "name" : "Incomplete"
+      },
+      "body_part" : {
+        "id" : 37,
+        "name" : "Head"
+      }
+    }
+  },
+  {
+  "id" : "8887961c-cda3-4c79-b28d-7e3c8ea250dc",
+  "index" : 16,
+  "period" : 1,
+  "timestamp" : "00:00:10.419",
+  "minute" : 0,
+  "second" : 10,
+  "type" : {
+    "id" : 4,
+    "name" : "Duel"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 38,
+    "name" : "Tottenham Hotspur"
+  },
+
+  "player" : {
+    "id" : 3082,
+    "name" : "Harry Winks"
+  },
+  "position" : {
+    "id" : 15,
+    "name" : "Left Center Midfield"
+  },
+  "location" : [ 44.9, 60.7 ],
+  "duration" : 0.0,
+  "under_pressure" : true,
+  "related_events" : [ "70ba5469-65c6-457b-aeee-280a2d2a79c1" ],
+  "duel" : {
+    "type" : {
+      "id" : 10,
+      "name" : "Aerial Lost"
+    }
+  }
+  },
+  {
+  "id" : "df4587a3-40a4-4b68-9a72-e48761ac6a4a",
+  "index" : 22,
+  "period" : 1,
+  "timestamp" : "00:00:15.700",
+  "minute" : 0,
+  "second" : 15,
+  "type" : {
+    "id" : 17,
+    "name" : "Pressure"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 38,
+    "name" : "Tottenham Hotspur"
+  },
+
+  "player" : {
+    "id" : 3082,
+    "name" : "Harry Winks"
+  },
+  "position" : {
+    "id" : 15,
+    "name" : "Left Center Midfield"
+  },
+
+  "location" : [ 52.6, 59.6 ],
+  "duration" : 0.474507,
+    "related_events" : [ "0be6b52c-a97a-40fd-aa49-ec977ed51727", "80805ccb-f84b-4e42-a1fd-5fb5f07c6bfa", "bdead4f4-7821-4837-9edc-424a8c433a65" ]
+  },
+  {
+    "id" : "80805ccb-f84b-4e42-a1fd-5fb5f07c6bfa",
+  "index" : 24,
+  "period" : 1,
+  "timestamp" : "00:00:15.972",
+  "minute" : 0,
+  "second" : 15,
+  "type" : {
+    "id" : 43,
+    "name" : "Carry"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+
+    "player" : {
+    "id" : 3567,
+    "name" : "Georginio Wijnaldum"
+  },
+  "position" : {
+    "id" : 15,
+    "name" : "Left Center Midfield"
+  },
+  "location" : [ 65.4, 19.2 ],
+  "duration" : 0.073105,
+
+    "under_pressure" : true,
+    "related_events" : [ "0be6b52c-a97a-40fd-aa49-ec977ed51727", "bdead4f4-7821-4837-9edc-424a8c433a65", "df4587a3-40a4-4b68-9a72-e48761ac6a4a" ],
+
+    "carry" : {
+    "end_location" : [ 64.7, 18.4 ]
+    }
+  },
+  {
+  "id" : "8ff4ccaf-29e0-4476-bd12-3d0bfd45d510",
+  "index" : 33,
+  "period" : 1,
+  "timestamp" : "00:00:22.971",
+  "minute" : 0,
+  "second" : 22,
+  "type" : {
+    "id" : 22,
+    "name" : "Foul Committed"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 38,
+    "name" : "Tottenham Hotspur"
+  },
+
+    "player" : {
+    "id" : 3091,
+    "name" : "Moussa Sissoko"
+  },
+
+    "position" : {
+    "id" : 9,
+    "name" : "Right Defensive Midfield"
+  },
+  "location" : [ 15.7, 54.2 ],
+  "duration" : 0.0,
+
+    "foul_committed" : {
+    "penalty" : true,
+    "type" : {
+      "id" : 24,
+      "name" : "Handball"
+    }
+  }
+  },
+  {
+  "id" : "ea96e2b2-af1e-4157-a700-5919a9c075dc",
+  "index" : 34,
+  "period" : 1,
+  "timestamp" : "00:01:48.568",
+  "minute" : 1,
+  "second" : 48,
+  "type" : {
+    "id" : 16,
+    "name" : "Shot"
+  },
+  "possession" : 3,
+  "possession_team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "play_pattern" : {
+    "id" : 5,
+    "name" : "Other"
+  },
+  "team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "player" : {
+    "id" : 3531,
+    "name" : "Mohamed Salah"
+  },
+  "position" : {
+    "id" : 17,
+    "name" : "Right Wing"
+  },
+  "location" : [ 108.2, 40.1 ],
+  "duration" : 0.390909,
+  "related_events" : [ "f217b194-5f63-4e41-8d4f-e6a8f56733a4" ],
+
+    "shot" : {
+    "stats_bomb_xg" : 0.7835,
+    "end_location" : [ 120.0, 42.5, 0.9 ],
+    "technique" : {
+      "id" : 93,
+      "name" : "Normal"
+    },
+    "body_part" : {
+      "id" : 38,
+      "name" : "Left Foot"
+    },
+    "type" : {
+      "id" : 88,
+      "name" : "Penalty"
+    },
+    "outcome" : {
+      "id" : 97,
+      "name" : "Goal"
+    }
+  }
+  },
+  {
+    "id" : "f217b194-5f63-4e41-8d4f-e6a8f56733a4",
+    "index" : 35,
+    "period" : 1,
+    "timestamp" : "00:01:48.959",
+    "minute" : 1,
+    "second" : 48,
+    "type" : {
+      "id" : 23,
+      "name" : "Goal Keeper"
+    },
+    "possession" : 3,
+    "possession_team" : {
+      "id" : 24,
+      "name" : "Liverpool"
+    },
+    "play_pattern" : {
+      "id" : 5,
+      "name" : "Other"
+    },
+    "team" : {
+      "id" : 38,
+      "name" : "Tottenham Hotspur"
+    },
+    "player" : {
+      "id" : 3099,
+      "name" : "Hugo Lloris"
+    },
+    "position" : {
+      "id" : 1,
+      "name" : "Goalkeeper"
+    },
+    "location" : [ 1.0, 40.0 ],
+    "duration" : 0.0,
+    "related_events" : [ "ea96e2b2-af1e-4157-a700-5919a9c075dc" ],
+
+    "goalkeeper" : {
+      "position" : {
+        "id" : 44,
+        "name" : "Set"
+      },
+      "type" : {
+        "id" : 28,
+        "name" : "Penalty Conceded"
+      },
+      "outcome" : {
+        "id" : 55,
+        "name" : "No Touch"
+      },
+      "technique" : {
+        "id" : 45,
+        "name" : "Diving"
+      }
+    }
+  },
+  {
+  "id" : "4ade8d61-2e78-4f07-be68-08416d0be74e",
+  "index" : 39,
+  "period" : 1,
+  "timestamp" : "00:02:47.152",
+  "minute" : 2,
+  "second" : 47,
+  "type" : {
+    "id" : 9,
+    "name" : "Clearance"
+  },
+  "possession" : 4,
+  "possession_team" : {
+    "id" : 38,
+    "name" : "Tottenham Hotspur"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "player" : {
+    "id" : 3669,
+    "name" : "Virgil van Dijk"
+  },
+  "position" : {
+    "id" : 5,
+    "name" : "Left Center Back"
+  },
+  "location" : [ 13.9, 21.3 ],
+  "duration" : 0.0,
+
+    "under_pressure" : true,
+  "related_events" : [ "5a153bbb-1e1e-4949-80d8-782d08b21bd6" ],
+  "clearance" : {
+    "head" : true,
+    "body_part" : {
+      "id" : 37,
+      "name" : "Head"
+    }
+  }
+ },
+  {
+  "id" : "679ccb6a-8d3c-43bd-b5c7-e0d5d057f6e7",
+  "index" : 40,
+  "period" : 1,
+  "timestamp" : "00:02:48.510",
+  "minute" : 2,
+  "second" : 48,
+  "type" : {
+    "id" : 2,
+    "name" : "Ball Recovery"
+  },
+  "possession" : 4,
+  "possession_team" : {
+    "id" : 38,
+    "name" : "Tottenham Hotspur"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 38,
+    "name" : "Tottenham Hotspur"
+  },
+  "player" : {
+    "id" : 3043,
+    "name" : "Christian Dannemann Eriksen"
+  },
+  "position" : {
+    "id" : 17,
+    "name" : "Right Wing"
+  },
+  "location" : [ 97.8, 68.2 ],
+  "duration" : 0.0
+},
+  {
+    "id" : "a40924e7-b5ca-4f23-9025-ac535d63dab8",
+    "index" : 58,
+    "period" : 1,
+    "timestamp" : "00:03:01.342",
+    "minute" : 3,
+    "second" : 1,
+    "type" : {
+      "id" : 22,
+      "name" : "Foul Committed"
+    },
+    "possession" : 4,
+    "possession_team" : {
+      "id" : 38,
+      "name" : "Tottenham Hotspur"
+    },
+    "play_pattern" : {
+      "id" : 9,
+      "name" : "From Kick Off"
+    },
+    "team" : {
+      "id" : 24,
+      "name" : "Liverpool"
+    },
+    "player" : {
+      "id" : 3629,
+      "name" : "Sadio Mané"
+    },
+    "position" : {
+      "id" : 21,
+      "name" : "Left Wing"
+    },
+    "location" : [ 71.6, 18.0 ],
+    "duration" : 0.0,
+    "related_events" : [ "ab97cfb7-8813-4f55-a13f-315fdc00a70f" ],
+    "foul_committed" : {
+      "advantage" : true
+    }
+  },
+  {
+  "id" : "ab97cfb7-8813-4f55-a13f-315fdc00a70f",
+  "index" : 59,
+  "period" : 1,
+  "timestamp" : "00:03:01.342",
+  "minute" : 3,
+  "second" : 1,
+  "type" : {
+    "id" : 21,
+    "name" : "Foul Won"
+  },
+  "possession" : 4,
+  "possession_team" : {
+    "id" : 38,
+    "name" : "Tottenham Hotspur"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 38,
+    "name" : "Tottenham Hotspur"
+  },
+  "player" : {
+    "id" : 3308,
+    "name" : "Kieran Trippier"
+  },
+  "position" : {
+    "id" : 2,
+    "name" : "Right Back"
+  },
+  "location" : [ 48.5, 62.1 ],
+  "duration" : 0.0,
+  "under_pressure" : true,
+  "related_events" : [ "a40924e7-b5ca-4f23-9025-ac535d63dab8" ],
+  "foul_won" : {
+    "advantage" : true
+  }
+ },
+  {
+  "id" : "5df26385-53a4-433a-be3a-29a4f6f4877b",
+  "index" : 74,
+  "period" : 1,
+  "timestamp" : "00:03:24.585",
+  "minute" : 3,
+  "second" : 24,
+  "type" : {
+    "id" : 10,
+    "name" : "Interception"
+  },
+  "possession" : 5,
+  "possession_team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "play_pattern" : {
+    "id" : 4,
+    "name" : "From Throw In"
+  },
+  "team" : {
+    "id" : 38,
+    "name" : "Tottenham Hotspur"
+  },
+  "player" : {
+    "id" : 3594,
+    "name" : "Danny Rose"
+  },
+  "position" : {
+    "id" : 6,
+    "name" : "Left Back"
+  },
+  "location" : [ 56.4, 28.9 ],
+  "duration" : 0.0,
+  "related_events" : [ "8357ce7c-c0f1-44b0-bbb8-d1a66bcf1d0e" ],
+  "interception" : {
+    "outcome" : {
+      "id" : 13,
+      "name" : "Lost In Play"
+    }
+  }
+},
+  {
+  "id" : "adb3a5d5-469d-4a35-a4a9-09652fffa260",
+  "index" : 79,
+  "period" : 1,
+  "timestamp" : "00:03:30.209",
+  "minute" : 3,
+  "second" : 30,
+  "type" : {
+    "id" : 38,
+    "name" : "Miscontrol"
+  },
+  "possession" : 5,
+  "possession_team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "play_pattern" : {
+    "id" : 4,
+    "name" : "From Throw In"
+  },
+  "team" : {
+    "id" : 24,
+    "name" : "Liverpool"
+  },
+  "player" : {
+    "id" : 3535,
+    "name" : "Roberto Firmino Barbosa de Oliveira"
+  },
+  "position" : {
+    "id" : 23,
+    "name" : "Center Forward"
+  },
+  "location" : [ 54.6, 46.8 ],
+  "duration" : 0.0
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+  "id" : "98e24382-faec-4ca1-a87e-929a28e7116d",
+  "index" : 1,
+  "period" : 1,
+  "timestamp" : "00:00:00.000",
+  "minute" : 0,
+  "second" : 0,
+  "type" : {
+    "id" : 35,
+    "name" : "Starting XI"
+  },
+  "possession" : 1,
+  "possession_team" : {
+    "id" : 779,
+    "name" : "Argentina"
+  },
+  "play_pattern" : {
+    "id" : 1,
+    "name" : "Regular Play"
+  },
+  "team" : {
+    "id" : 779,
+    "name" : "Argentina"
+  },
+  "duration" : 0.0,
+  "tactics" : {
+    "formation" : 3511,
+    "lineup" : [ {
+      "player" : {
+        "id" : 38640,
+        "name" : "Neri Alberto Pumpido Barrinat"
+      },
+      "position" : {
+        "id" : 1,
+        "name" : "Goalkeeper"
+      },
+      "jersey_number" : 18
+    }, {
+      "player" : {
+        "id" : 38643,
+        "name" : "José Luis Cuciuffo"
+      },
+      "position" : {
+        "id" : 3,
+        "name" : "Right Center Back"
+      },
+      "jersey_number" : 9
+    }, {
+      "player" : {
+        "id" : 38642,
+        "name" : "José Luis Brown"
+      },
+      "position" : {
+        "id" : 4,
+        "name" : "Center Back"
+      },
+      "jersey_number" : 5
+    }, {
+      "player" : {
+        "id" : 38657,
+        "name" : "Óscar Alfredo Ruggeri Zocola"
+      },
+      "position" : {
+        "id" : 5,
+        "name" : "Left Center Back"
+      },
+      "jersey_number" : 19
+    }, {
+      "player" : {
+        "id" : 38654,
+        "name" : "Ricardo Omar Giusti"
+      },
+      "position" : {
+        "id" : 7,
+        "name" : "Right Wing Back"
+      },
+      "jersey_number" : 14
+    }, {
+      "player" : {
+        "id" : 38661,
+        "name" : "Julio Jorge Olarticoechea"
+      },
+      "position" : {
+        "id" : 8,
+        "name" : "Left Wing Back"
+      },
+      "jersey_number" : 16
+    }, {
+      "player" : {
+        "id" : 38645,
+        "name" : "Sergio Daniel Batista"
+      },
+      "position" : {
+        "id" : 10,
+        "name" : "Center Defensive Midfield"
+      },
+      "jersey_number" : 2
+    }, {
+      "player" : {
+        "id" : 38644,
+        "name" : "Héctor Adolfo Enrique"
+      },
+      "position" : {
+        "id" : 13,
+        "name" : "Right Center Midfield"
+      },
+      "jersey_number" : 12
+    }, {
+      "player" : {
+        "id" : 38646,
+        "name" : "Jorge Luis Burruchaga"
+      },
+      "position" : {
+        "id" : 15,
+        "name" : "Left Center Midfield"
+      },
+      "jersey_number" : 7
+    }, {
+      "player" : {
+        "id" : 38641,
+        "name" : "Diego Armando Maradona"
+      },
+      "position" : {
+        "id" : 19,
+        "name" : "Center Attacking Midfield"
+      },
+      "jersey_number" : 10
+    }, {
+      "player" : {
+        "id" : 38647,
+        "name" : "Jorge Alberto Francisco Valdano Castellano"
+      },
+      "position" : {
+        "id" : 23,
+        "name" : "Center Forward"
+      },
+      "jersey_number" : 11
+    } ]
+  }
+},
+  {
+  "id" : "f9399122-dc4b-4685-b13c-505e1c86c6cc",
+  "index" : 2,
+  "period" : 1,
+  "timestamp" : "00:00:00.000",
+  "minute" : 0,
+  "second" : 0,
+  "type" : {
+    "id" : 35,
+    "name" : "Starting XI"
+  },
+  "possession" : 1,
+  "possession_team" : {
+    "id" : 779,
+    "name" : "Argentina"
+  },
+  "play_pattern" : {
+    "id" : 1,
+    "name" : "Regular Play"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "duration" : 0.0,
+  "tactics" : {
+    "formation" : 442,
+    "lineup" : [ {
+      "player" : {
+        "id" : 38658,
+        "name" : "Peter Shilton"
+      },
+      "position" : {
+        "id" : 1,
+        "name" : "Goalkeeper"
+      },
+      "jersey_number" : 1
+    }, {
+      "player" : {
+        "id" : 38649,
+        "name" : "Gary Michael Stevens"
+      },
+      "position" : {
+        "id" : 2,
+        "name" : "Right Back"
+      },
+      "jersey_number" : 2
+    }, {
+      "player" : {
+        "id" : 38653,
+        "name" : "Terry Fenwick"
+      },
+      "position" : {
+        "id" : 3,
+        "name" : "Right Center Back"
+      },
+      "jersey_number" : 14
+    }, {
+      "player" : {
+        "id" : 38659,
+        "name" : "Terry Butcher"
+      },
+      "position" : {
+        "id" : 5,
+        "name" : "Left Center Back"
+      },
+      "jersey_number" : 6
+    }, {
+      "player" : {
+        "id" : 38650,
+        "name" : "Kenny Sansom"
+      },
+      "position" : {
+        "id" : 6,
+        "name" : "Left Back"
+      },
+      "jersey_number" : 3
+    }, {
+      "player" : {
+        "id" : 38660,
+        "name" : "Glenn Hoddle"
+      },
+      "position" : {
+        "id" : 9,
+        "name" : "Right Defensive Midfield"
+      },
+      "jersey_number" : 4
+    }, {
+      "player" : {
+        "id" : 38656,
+        "name" : "Peter Reid"
+      },
+      "position" : {
+        "id" : 11,
+        "name" : "Left Defensive Midfield"
+      },
+      "jersey_number" : 16
+    }, {
+      "player" : {
+        "id" : 38651,
+        "name" : "Trevor Steven"
+      },
+      "position" : {
+        "id" : 12,
+        "name" : "Right Midfield"
+      },
+      "jersey_number" : 17
+    }, {
+      "player" : {
+        "id" : 38648,
+        "name" : "Steve Hodge"
+      },
+      "position" : {
+        "id" : 16,
+        "name" : "Left Midfield"
+      },
+      "jersey_number" : 18
+    }, {
+      "player" : {
+        "id" : 38559,
+        "name" : "Peter Beardsley"
+      },
+      "position" : {
+        "id" : 22,
+        "name" : "Right Center Forward"
+      },
+      "jersey_number" : 20
+    }, {
+      "player" : {
+        "id" : 38662,
+        "name" : "Gary Lineker"
+      },
+      "position" : {
+        "id" : 24,
+        "name" : "Left Center Forward"
+      },
+      "jersey_number" : 10
+    } ]
+  }
+},
+  {
+  "id" : "3a1eafa7-9f36-43b4-9b3a-6b5f8ad23b3b",
+  "index" : 3,
+  "period" : 1,
+  "timestamp" : "00:00:00.000",
+  "minute" : 0,
+  "second" : 0,
+  "type" : {
+    "id" : 18,
+    "name" : "Half Start"
+  },
+  "possession" : 1,
+  "possession_team" : {
+    "id" : 779,
+    "name" : "Argentina"
+  },
+  "play_pattern" : {
+    "id" : 1,
+    "name" : "Regular Play"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "duration" : 0.0,
+  "related_events" : [ "06b3c460-01cf-49ba-84f0-f25cf03b5d3a" ]
+},
+  {
+  "id" : "06b3c460-01cf-49ba-84f0-f25cf03b5d3a",
+  "index" : 4,
+  "period" : 1,
+  "timestamp" : "00:00:00.000",
+  "minute" : 0,
+  "second" : 0,
+  "type" : {
+    "id" : 18,
+    "name" : "Half Start"
+  },
+  "possession" : 1,
+  "possession_team" : {
+    "id" : 779,
+    "name" : "Argentina"
+  },
+  "play_pattern" : {
+    "id" : 1,
+    "name" : "Regular Play"
+  },
+  "team" : {
+    "id" : 779,
+    "name" : "Argentina"
+  },
+  "duration" : 0.0,
+  "related_events" : [ "3a1eafa7-9f36-43b4-9b3a-6b5f8ad23b3b" ]
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+  "id" : "78c4c95e-c90f-48e5-8fc9-a05d58dd9851",
+  "index" : 5,
+  "period" : 1,
+  "timestamp" : "00:00:00.194",
+  "minute" : 0,
+  "second" : 0,
+  "type" : {
+    "id" : 30,
+    "name" : "Pass"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38559,
+    "name" : "Peter Beardsley"
+  },
+  "position" : {
+    "id" : 22,
+    "name" : "Right Center Forward"
+  },
+  "location" : [ 61.0, 40.1 ],
+  "duration" : 0.519033,
+  "related_events" : [ "0df0c37e-c5e9-436c-8bce-fce1e7c65c86" ],
+  "pass" : {
+    "recipient" : {
+      "id" : 38662,
+      "name" : "Gary Lineker"
+    },
+    "length" : 2.0248456,
+    "angle" : 2.145101,
+    "height" : {
+      "id" : 1,
+      "name" : "Ground Pass"
+    },
+    "end_location" : [ 59.9, 41.8 ],
+    "body_part" : {
+      "id" : 40,
+      "name" : "Right Foot"
+    },
+    "type" : {
+      "id" : 65,
+      "name" : "Kick Off"
+    }
+  }
+}, {
+  "id" : "0df0c37e-c5e9-436c-8bce-fce1e7c65c86",
+  "index" : 6,
+  "period" : 1,
+  "timestamp" : "00:00:00.713",
+  "minute" : 0,
+  "second" : 0,
+  "type" : {
+    "id" : 42,
+    "name" : "Ball Receipt*"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38662,
+    "name" : "Gary Lineker"
+  },
+  "position" : {
+    "id" : 24,
+    "name" : "Left Center Forward"
+  },
+  "location" : [ 59.9, 41.8 ],
+  "related_events" : [ "78c4c95e-c90f-48e5-8fc9-a05d58dd9851" ]
+}, {
+  "id" : "89185072-efb7-4c33-90f1-b117a3fea899",
+  "index" : 7,
+  "period" : 1,
+  "timestamp" : "00:00:00.713",
+  "minute" : 0,
+  "second" : 0,
+  "type" : {
+    "id" : 43,
+    "name" : "Carry"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38662,
+    "name" : "Gary Lineker"
+  },
+  "position" : {
+    "id" : 24,
+    "name" : "Left Center Forward"
+  },
+  "location" : [ 59.9, 41.8 ],
+  "duration" : 0.039999,
+  "related_events" : [ "0df0c37e-c5e9-436c-8bce-fce1e7c65c86", "ef8a9aaf-c3c4-4863-89d1-60f97e4917e8" ],
+  "carry" : {
+    "end_location" : [ 58.2, 41.1 ]
+  }
+}, {
+  "id" : "ef8a9aaf-c3c4-4863-89d1-60f97e4917e8",
+  "index" : 8,
+  "period" : 1,
+  "timestamp" : "00:00:00.753",
+  "minute" : 0,
+  "second" : 0,
+  "type" : {
+    "id" : 30,
+    "name" : "Pass"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38662,
+    "name" : "Gary Lineker"
+  },
+  "position" : {
+    "id" : 24,
+    "name" : "Left Center Forward"
+  },
+  "location" : [ 58.2, 41.1 ],
+  "duration" : 0.506074,
+  "related_events" : [ "d6d9852c-f20d-46b6-9456-2d88e3bc1cf0" ],
+  "pass" : {
+    "recipient" : {
+      "id" : 38660,
+      "name" : "Glenn Hoddle"
+    },
+    "length" : 2.531798,
+    "angle" : -2.9829373,
+    "height" : {
+      "id" : 1,
+      "name" : "Ground Pass"
+    },
+    "end_location" : [ 55.7, 40.7 ],
+    "body_part" : {
+      "id" : 40,
+      "name" : "Right Foot"
+    }
+  }
+}, {
+  "id" : "d6d9852c-f20d-46b6-9456-2d88e3bc1cf0",
+  "index" : 9,
+  "period" : 1,
+  "timestamp" : "00:00:01.259",
+  "minute" : 0,
+  "second" : 1,
+  "type" : {
+    "id" : 42,
+    "name" : "Ball Receipt*"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38660,
+    "name" : "Glenn Hoddle"
+  },
+  "position" : {
+    "id" : 9,
+    "name" : "Right Defensive Midfield"
+  },
+  "location" : [ 55.7, 40.7 ],
+  "related_events" : [ "ef8a9aaf-c3c4-4863-89d1-60f97e4917e8" ]
+}, {
+  "id" : "33ef4c1c-3841-40ce-b369-72d5a5e008c0",
+  "index" : 10,
+  "period" : 1,
+  "timestamp" : "00:00:01.259",
+  "minute" : 0,
+  "second" : 1,
+  "type" : {
+    "id" : 43,
+    "name" : "Carry"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38660,
+    "name" : "Glenn Hoddle"
+  },
+  "position" : {
+    "id" : 9,
+    "name" : "Right Defensive Midfield"
+  },
+  "location" : [ 55.7, 40.7 ],
+  "duration" : 0.765492,
+  "under_pressure" : true,
+  "related_events" : [ "46826ae5-5e30-4d4b-94ae-a0b1d8c26b21", "d6d9852c-f20d-46b6-9456-2d88e3bc1cf0", "f80bd866-958d-46c0-8f8a-651dce50a7a2" ],
+  "carry" : {
+    "end_location" : [ 56.0, 42.7 ]
+  }
+}, {
+  "id" : "46826ae5-5e30-4d4b-94ae-a0b1d8c26b21",
+  "index" : 11,
+  "period" : 1,
+  "timestamp" : "00:00:01.917",
+  "minute" : 0,
+  "second" : 1,
+  "type" : {
+    "id" : 17,
+    "name" : "Pressure"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 779,
+    "name" : "Argentina"
+  },
+  "player" : {
+    "id" : 38647,
+    "name" : "Jorge Alberto Francisco Valdano Castellano"
+  },
+  "position" : {
+    "id" : 23,
+    "name" : "Center Forward"
+  },
+  "location" : [ 60.2, 42.5 ],
+  "duration" : 0.32523,
+  "related_events" : [ "33ef4c1c-3841-40ce-b369-72d5a5e008c0", "f80bd866-958d-46c0-8f8a-651dce50a7a2" ]
+}, {
+  "id" : "f80bd866-958d-46c0-8f8a-651dce50a7a2",
+  "index" : 12,
+  "period" : 1,
+  "timestamp" : "00:00:02.025",
+  "minute" : 0,
+  "second" : 2,
+  "type" : {
+    "id" : 30,
+    "name" : "Pass"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38660,
+    "name" : "Glenn Hoddle"
+  },
+  "position" : {
+    "id" : 9,
+    "name" : "Right Defensive Midfield"
+  },
+  "location" : [ 56.0, 42.7 ],
+  "duration" : 1.930918,
+  "under_pressure" : true,
+  "related_events" : [ "3722caa8-e5a5-4a6d-b858-17469cffc9e2", "46826ae5-5e30-4d4b-94ae-a0b1d8c26b21" ],
+  "pass" : {
+    "recipient" : {
+      "id" : 38650,
+      "name" : "Kenny Sansom"
+    },
+    "length" : 22.963015,
+    "angle" : -2.2883973,
+    "height" : {
+      "id" : 1,
+      "name" : "Ground Pass"
+    },
+    "end_location" : [ 40.9, 25.4 ],
+    "body_part" : {
+      "id" : 40,
+      "name" : "Right Foot"
+    }
+  }
+}, {
+  "id" : "3722caa8-e5a5-4a6d-b858-17469cffc9e2",
+  "index" : 13,
+  "period" : 1,
+  "timestamp" : "00:00:03.956",
+  "minute" : 0,
+  "second" : 3,
+  "type" : {
+    "id" : 42,
+    "name" : "Ball Receipt*"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38650,
+    "name" : "Kenny Sansom"
+  },
+  "position" : {
+    "id" : 6,
+    "name" : "Left Back"
+  },
+  "location" : [ 40.9, 25.4 ],
+  "related_events" : [ "f80bd866-958d-46c0-8f8a-651dce50a7a2" ]
+}, {
+  "id" : "c8a709b4-6027-483b-bb48-5bcbbf14cbcf",
+  "index" : 14,
+  "period" : 1,
+  "timestamp" : "00:00:03.956",
+  "minute" : 0,
+  "second" : 3,
+  "type" : {
+    "id" : 43,
+    "name" : "Carry"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38650,
+    "name" : "Kenny Sansom"
+  },
+  "position" : {
+    "id" : 6,
+    "name" : "Left Back"
+  },
+  "location" : [ 40.9, 25.4 ],
+  "duration" : 1.142804,
+  "related_events" : [ "3722caa8-e5a5-4a6d-b858-17469cffc9e2", "89a1f99c-fdc6-4099-85a9-a4b773a98dac" ],
+  "carry" : {
+    "end_location" : [ 40.9, 25.0 ]
+  }
+}, {
+  "id" : "89a1f99c-fdc6-4099-85a9-a4b773a98dac",
+  "index" : 15,
+  "period" : 1,
+  "timestamp" : "00:00:05.099",
+  "minute" : 0,
+  "second" : 5,
+  "type" : {
+    "id" : 30,
+    "name" : "Pass"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38650,
+    "name" : "Kenny Sansom"
+  },
+  "position" : {
+    "id" : 6,
+    "name" : "Left Back"
+  },
+  "location" : [ 40.9, 25.0 ],
+  "duration" : 1.954041,
+  "related_events" : [ "8cd3abc8-ac6b-481e-aa29-a2f5bed0c4b7" ],
+  "pass" : {
+    "recipient" : {
+      "id" : 38648,
+      "name" : "Steve Hodge"
+    },
+    "length" : 24.027693,
+    "angle" : -1.0382282,
+    "height" : {
+      "id" : 1,
+      "name" : "Ground Pass"
+    },
+    "end_location" : [ 53.1, 4.3 ],
+    "body_part" : {
+      "id" : 38,
+      "name" : "Left Foot"
+    }
+  }
+}, {
+  "id" : "8cd3abc8-ac6b-481e-aa29-a2f5bed0c4b7",
+  "index" : 16,
+  "period" : 1,
+  "timestamp" : "00:00:07.053",
+  "minute" : 0,
+  "second" : 7,
+  "type" : {
+    "id" : 42,
+    "name" : "Ball Receipt*"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38648,
+    "name" : "Steve Hodge"
+  },
+  "position" : {
+    "id" : 16,
+    "name" : "Left Midfield"
+  },
+  "location" : [ 53.1, 4.3 ],
+  "related_events" : [ "89a1f99c-fdc6-4099-85a9-a4b773a98dac" ]
+}, {
+  "id" : "e10bb7b6-3128-4675-92d2-5003c242f0f3",
+  "index" : 17,
+  "period" : 1,
+  "timestamp" : "00:00:07.053",
+  "minute" : 0,
+  "second" : 7,
+  "type" : {
+    "id" : 43,
+    "name" : "Carry"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38648,
+    "name" : "Steve Hodge"
+  },
+  "position" : {
+    "id" : 16,
+    "name" : "Left Midfield"
+  },
+  "location" : [ 53.1, 4.3 ],
+  "duration" : 0.128131,
+  "related_events" : [ "1a081f3c-3b93-4a33-8865-af0d80486373", "8cd3abc8-ac6b-481e-aa29-a2f5bed0c4b7" ],
+  "carry" : {
+    "end_location" : [ 53.1, 4.3 ]
+  }
+}, {
+  "id" : "1a081f3c-3b93-4a33-8865-af0d80486373",
+  "index" : 18,
+  "period" : 1,
+  "timestamp" : "00:00:07.181",
+  "minute" : 0,
+  "second" : 7,
+  "type" : {
+    "id" : 30,
+    "name" : "Pass"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38648,
+    "name" : "Steve Hodge"
+  },
+  "position" : {
+    "id" : 16,
+    "name" : "Left Midfield"
+  },
+  "location" : [ 53.1, 4.3 ],
+  "duration" : 1.494612,
+  "related_events" : [ "fc44721c-0b9d-43e7-9694-fdcf34c61ee3" ],
+  "pass" : {
+    "recipient" : {
+      "id" : 38650,
+      "name" : "Kenny Sansom"
+    },
+    "length" : 16.694012,
+    "angle" : 1.9513026,
+    "height" : {
+      "id" : 1,
+      "name" : "Ground Pass"
+    },
+    "end_location" : [ 46.9, 19.8 ],
+    "body_part" : {
+      "id" : 38,
+      "name" : "Left Foot"
+    }
+  }
+}, {
+  "id" : "3c664680-95b5-4f3e-a301-c2155a128707",
+  "index" : 19,
+  "period" : 1,
+  "timestamp" : "00:00:08.437",
+  "minute" : 0,
+  "second" : 8,
+  "type" : {
+    "id" : 17,
+    "name" : "Pressure"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 779,
+    "name" : "Argentina"
+  },
+  "player" : {
+    "id" : 38641,
+    "name" : "Diego Armando Maradona"
+  },
+  "position" : {
+    "id" : 19,
+    "name" : "Center Attacking Midfield"
+  },
+  "location" : [ 68.8, 62.9 ],
+  "duration" : 0.811957,
+  "related_events" : [ "c2e6af4d-4591-4c14-9d9a-eddc9c072369", "fc44721c-0b9d-43e7-9694-fdcf34c61ee3" ]
+}, {
+  "id" : "fc44721c-0b9d-43e7-9694-fdcf34c61ee3",
+  "index" : 20,
+  "period" : 1,
+  "timestamp" : "00:00:08.675",
+  "minute" : 0,
+  "second" : 8,
+  "type" : {
+    "id" : 42,
+    "name" : "Ball Receipt*"
+  },
+  "possession" : 2,
+  "possession_team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "play_pattern" : {
+    "id" : 9,
+    "name" : "From Kick Off"
+  },
+  "team" : {
+    "id" : 768,
+    "name" : "England"
+  },
+  "player" : {
+    "id" : 38650,
+    "name" : "Kenny Sansom"
+  },
+  "position" : {
+    "id" : 6,
+    "name" : "Left Back"
+  },
+  "location" : [ 46.9, 19.8 ],
+  "under_pressure" : true,
+  "related_events" : [ "1a081f3c-3b93-4a33-8865-af0d80486373", "3c664680-95b5-4f3e-a301-c2155a128707" ]
+}
+]
